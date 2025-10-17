@@ -159,7 +159,7 @@ Padding(
                 children: [
                   Text(
                   'Nos categories',
-                  style: context.textTheme.titleLarge!.copyWith(fontSize: 24)
+                  style: context.textTheme.titleLarge!.copyWith(fontSize: 20)
                   ),
                   gapW4,
                   InkWell(
@@ -202,7 +202,7 @@ Padding(
                   children: [
                     Text(
                    'Cours les plus solicite',
-                    style: context.textTheme.titleLarge!.copyWith(fontSize: 24)
+                    style: context.textTheme.titleLarge!.copyWith(fontSize: 20)
                     ),
                     gapW4,
                     InkWell(
