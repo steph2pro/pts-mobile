@@ -109,10 +109,11 @@ class AppTheme {
         // centerTitle: true,
         titleTextStyle: font.copyWith(fontSize: 18, fontWeight: FontWeight.w500),
       ),
-      bottomAppBarTheme: BottomAppBarTheme(
-        color: colors.onSecondary,
+      bottomAppBarTheme: BottomAppBarThemeData(
+        color: colors.surface,
         elevation: 0,
       ),
+
       listTileTheme: ListTileThemeData(
         contentPadding: const EdgeInsets.symmetric(horizontal: Dimens.listTilePaddingLeft, vertical: Dimens.listTilePaddingTop),
         tileColor: colors.surface,

@@ -27,12 +27,8 @@ mixin _$CoursModel {
   String get btnText => throw _privateConstructorUsedError;
   String? get prise => throw _privateConstructorUsedError;
 
-  /// Serializes this CoursModel to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-
-  /// Create a copy of CoursModel
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   $CoursModelCopyWith<CoursModel> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -62,8 +58,6 @@ class _$CoursModelCopyWithImpl<$Res, $Val extends CoursModel>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
-  /// Create a copy of CoursModel
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -128,8 +122,6 @@ class __$$CoursModelImplCopyWithImpl<$Res>
       _$CoursModelImpl _value, $Res Function(_$CoursModelImpl) _then)
       : super(_value, _then);
 
-  /// Create a copy of CoursModel
-  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -216,14 +208,12 @@ class _$CoursModelImpl implements _CoursModel {
             (identical(other.prise, prise) || other.prise == prise));
   }
 
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   int get hashCode => Object.hash(
       runtimeType, contentImage, title, profilImage, name, btnText, prise);
 
-  /// Create a copy of CoursModel
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
   _$$CoursModelImplCopyWith<_$CoursModelImpl> get copyWith =>
@@ -261,11 +251,8 @@ abstract class _CoursModel implements CoursModel {
   String get btnText;
   @override
   String? get prise;
-
-  /// Create a copy of CoursModel
-  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
+  @JsonKey(ignore: true)
   _$$CoursModelImplCopyWith<_$CoursModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

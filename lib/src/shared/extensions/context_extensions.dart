@@ -11,11 +11,13 @@ extension ThemeDataX on BuildContext {
 
   IconThemeData get iconTheme => Theme.of(this).iconTheme;
 
-  AppBarTheme get appBarTheme => Theme.of(this).appBarTheme;
+  AppBarThemeData get appBarTheme => Theme.of(this).appBarTheme;
 
-  BottomAppBarTheme get bottomAppBarTheme => Theme.of(this).bottomAppBarTheme;
+  // ✅ Correction ici : utiliser BottomAppBarThemeData au lieu de BottomAppBarTheme
+  BottomAppBarThemeData get bottomAppBarTheme => Theme.of(this).bottomAppBarTheme;
 
-  BottomNavigationBarThemeData get bottomNavigationBarTheme => Theme.of(this).bottomNavigationBarTheme;
+  BottomNavigationBarThemeData get bottomNavigationBarTheme =>
+      Theme.of(this).bottomNavigationBarTheme;
 }
 
 extension MediaQueryX on BuildContext {

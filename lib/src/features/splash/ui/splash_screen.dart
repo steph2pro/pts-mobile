@@ -1,8 +1,8 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
-import 'package:myschoolapp/src/core/routing/app_router.dart';
-import 'package:myschoolapp/src/core/theme/app_size.dart';
-import 'package:myschoolapp/src/shared/extensions/context_extensions.dart';
+import 'package:ptsmobile/src/core/routing/app_router.dart';
+import 'package:ptsmobile/src/core/theme/app_size.dart';
+import 'package:ptsmobile/src/shared/extensions/context_extensions.dart';
 
 @RoutePage()
 class SplashScreen extends StatefulWidget {
@@ -34,13 +34,14 @@ class _SplashScreenState extends State<SplashScreen> {
           mainAxisSize: MainAxisSize.min,
           children: [
             Image.asset(
-              "assets/images/logo.png",
+              "assets/images/logo.jpg",
               width: double.infinity,
               // height: 60,
             ),
             gapH16,
             Text(
-              "Suivez votre ecole en quelque click seulement",
+              "Découvrez le monde, Patrick Travel Services s’occupe du reste.",
+                    textAlign: TextAlign.center,
               style: context.textTheme.titleLarge!.copyWith(fontSize: 18, color: context.colorScheme.secondary ),
             ),
           ],

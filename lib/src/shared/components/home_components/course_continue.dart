@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:myschoolapp/src/core/theme/app_size.dart';
-import 'package:myschoolapp/src/shared/components/string_extionsions.dart';
-import 'package:myschoolapp/src/shared/extensions/context_extensions.dart';
+import 'package:ptsmobile/src/core/theme/app_size.dart';
+import 'package:ptsmobile/src/shared/components/string_extionsions.dart';
+import 'package:ptsmobile/src/shared/extensions/context_extensions.dart';
 
 class CourseContinue extends StatelessWidget {
   

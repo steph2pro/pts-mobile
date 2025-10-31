@@ -1,4 +1,4 @@
-import 'package:myschoolapp/src/features/home/models/cours_model.dart';
+import 'package:ptsmobile/src/features/home/models/cours_model.dart';
 
 final List<CoursModel> courses = [
     CoursModel(

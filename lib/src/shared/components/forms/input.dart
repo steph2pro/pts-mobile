@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:myschoolapp/src/core/theme/dimens.dart';
-import 'package:myschoolapp/src/shared/components/gap.dart';
-import 'package:myschoolapp/src/shared/extensions/context_extensions.dart';
+import 'package:ptsmobile/src/core/theme/dimens.dart';
+import 'package:ptsmobile/src/shared/components/gap.dart';
+import 'package:ptsmobile/src/shared/extensions/context_extensions.dart';
 
 class Input extends StatelessWidget {
   final FocusNode? focusNode;
